@@ -1,6 +1,6 @@
 # /myteams
 
-**A leadership council for your Claude Code sessions.**
+**A leadership council for your Claude Code & Codex sessions.**
 
 Five C-suite personas — CEO, CTO, CRO, CPO, and a board observer — that pressure-test your ideas, challenge your assumptions, and force harder thinking. Drop one file. Get a thinking partner that never agrees with you just to be agreeable.
 
