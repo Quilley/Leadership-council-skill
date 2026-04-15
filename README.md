@@ -1,4 +1,4 @@
-# A Executive council for discussion 
+# An executive council for discussion 
 
 **A leadership council for your Claude Code & Codex sessions.**
 
