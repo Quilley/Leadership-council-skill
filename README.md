@@ -1,4 +1,4 @@
-# An executive council for discussion 
+# Your executive council for idea & market validation
 
 **A leadership council for your Claude Code & Codex sessions.**
 
