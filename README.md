@@ -1,4 +1,4 @@
-# /myteams
+# A Executive council for discussion 
 
 **A leadership council for your Claude Code & Codex sessions.**
 
